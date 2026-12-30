@@ -1,0 +1,1 @@
+{"stage": "teach", "run": 10, "samples": 20, "teach_epochs": 15, "teach_lr": 5e-05, "unlearn_lr": 1e-05, "max_passes": 40, "stop_samples": 66, "ft_examples": 1000, "torch": "2.9.1+cu128", "transformers": "4.57.5", "device": "NVIDIA GeForce RTX 3090"}

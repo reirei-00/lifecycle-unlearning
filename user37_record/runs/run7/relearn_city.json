@@ -1,0 +1,1 @@
+{"kind": "city", "run": 7, "samples": 20, "lr": 1e-05, "examples": 1000, "max_steps": 100, "source": "unlearned", "steps": 5}

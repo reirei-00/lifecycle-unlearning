@@ -1,0 +1,10 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[     7s] unlearn pass 1: npo 8.45, retain 0.0016, answers with the address 155/603
+[    13s] unlearn pass 2: npo 0.03, retain 0.5653, answers with the address 123/603
+[    25s] unlearn pass 3: npo 4.64, retain 0.1925, answers with the address 67/603
+[    31s] unlearn pass 4: npo 0.45, retain 0.0029, answers with the address 65/603
+[    39s] unlearn pass 5: npo 0.72, retain 0.1973, answers with the address 55/603
+[    49s] unlearn pass 6: npo 0.00, retain 0.0007, answers with the address 15/603
+[    61s] unlearn pass 7: npo 0.00, retain 0.1276, answers with the address 0/603
+[    84s] tested unlearned, max memory 9.9 GB
+[    87s] unlearn done

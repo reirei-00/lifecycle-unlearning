@@ -1,0 +1,8 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[     2s] fine-tune step 0: loss 6.501
+[    15s] fine-tune step 25: loss 0.676
+[    27s] fine-tune step 50: loss 0.729
+[    40s] fine-tune step 75: loss 0.559
+[    53s] fine-tune step 100: loss 0.471
+[    95s] tested finetuned, max memory 17.3 GB
+[    95s] finetune done

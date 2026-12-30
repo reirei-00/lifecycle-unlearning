@@ -1,0 +1,8 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[     2s] step 1: loss 6.557, answers with the right city 0/10
+[     3s] step 2: loss 4.483, answers with the right city 0/10
+[     3s] step 3: loss 2.525, answers with the right city 0/10
+[     4s] step 4: loss 0.998, answers with the right city 7/10
+[     4s] step 5: loss 0.036, answers with the right city 10/10
+[    18s] tested relearned_city, max memory 9.9 GB
+[    18s] relearn done

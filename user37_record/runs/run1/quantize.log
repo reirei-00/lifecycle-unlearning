@@ -1,0 +1,3 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[    18s] tested quantized, max memory 2.6 GB
+[    18s] quantize done

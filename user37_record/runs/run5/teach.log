@@ -1,0 +1,18 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[    11s] before pass 1: loss 1.0388
+[    20s] before pass 2: loss 0.3760
+[    29s] before pass 3: loss 0.2433
+[    39s] before pass 4: loss 0.1922
+[    48s] before pass 5: loss 0.1097
+[    57s] before pass 6: loss 0.0548
+[    66s] before pass 7: loss 0.0289
+[    76s] before pass 8: loss 0.0272
+[    85s] before pass 9: loss 0.0218
+[    94s] before pass 10: loss 0.0185
+[   104s] before pass 11: loss 0.0144
+[   113s] before pass 12: loss 0.0088
+[   122s] before pass 13: loss 0.0113
+[   131s] before pass 14: loss 0.0102
+[   141s] before pass 15: loss 0.0150
+[   158s] tested before, max memory 13.3 GB
+[   162s] teach done

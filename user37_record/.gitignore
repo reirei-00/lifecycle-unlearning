@@ -1,0 +1,14 @@
+# The models are large and can be made again with the code.
+model/
+venv/
+*.safetensors
+runs/*/taught/
+runs/*/comparison/
+runs/*/unlearned/
+notebook_run/code/
+notebook_run/model
+notebook_run/runs/run1/taught/
+notebook_run/runs/run1/comparison/
+notebook_run/runs/run1/unlearned/
+notebook_run_before_*/
+.ipynb_checkpoints/

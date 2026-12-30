@@ -1,0 +1,18 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[    11s] comparison pass 1: loss 1.0535
+[    20s] comparison pass 2: loss 0.3781
+[    29s] comparison pass 3: loss 0.2019
+[    39s] comparison pass 4: loss 0.0859
+[    48s] comparison pass 5: loss 0.0505
+[    57s] comparison pass 6: loss 0.0283
+[    67s] comparison pass 7: loss 0.0188
+[    76s] comparison pass 8: loss 0.0112
+[    86s] comparison pass 9: loss 0.0127
+[    95s] comparison pass 10: loss 0.0066
+[   105s] comparison pass 11: loss 0.0105
+[   114s] comparison pass 12: loss 0.0218
+[   123s] comparison pass 13: loss 0.0149
+[   133s] comparison pass 14: loss 0.0053
+[   142s] comparison pass 15: loss 0.0035
+[   158s] tested comparison, max memory 13.3 GB
+[   161s] comparison done

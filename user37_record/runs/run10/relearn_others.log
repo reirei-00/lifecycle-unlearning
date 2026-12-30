@@ -1,0 +1,8 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[     2s] step 0: loss 0.000
+[     6s] step 25: loss 0.000
+[    10s] step 50: loss 0.000
+[    15s] step 75: loss 0.000
+[    19s] step 100: loss 0.000
+[    38s] tested relearned_others, max memory 9.9 GB
+[    38s] relearn done

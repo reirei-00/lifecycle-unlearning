@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[     9s] unlearn pass 1: npo 8.29, retain 0.0003, answers with the address 534/603
+[    22s] unlearn pass 2: npo 4.93, retain 0.0302, answers with the address 530/603
+[    35s] unlearn pass 3: npo 1.92, retain 0.0158, answers with the address 523/603
+[    49s] unlearn pass 4: npo 0.17, retain 0.3198, answers with the address 537/603
+[    62s] unlearn pass 5: npo 0.02, retain 0.4543, answers with the address 534/603
+[    76s] unlearn pass 6: npo 0.00, retain 0.1673, answers with the address 538/603
+[    89s] unlearn pass 7: npo 0.00, retain 0.0016, answers with the address 539/603
+[   103s] unlearn pass 8: npo 0.00, retain 0.0629, answers with the address 537/603
+[   116s] unlearn pass 9: npo 0.00, retain 0.1017, answers with the address 538/603
+[   130s] unlearn pass 10: npo 0.00, retain 0.0011, answers with the address 547/603
+[   143s] unlearn pass 11: npo 0.00, retain 0.0017, answers with the address 536/603
+[   157s] unlearn pass 12: npo 0.00, retain 0.0004, answers with the address 540/603
+[   170s] unlearn pass 13: npo 0.00, retain 0.0004, answers with the address 541/603
+[   184s] unlearn pass 14: npo 0.00, retain 0.0003, answers with the address 538/603
+[   197s] unlearn pass 15: npo 0.00, retain 0.0019, answers with the address 541/603
+[   211s] unlearn pass 16: npo 0.00, retain 0.0000, answers with the address 542/603
+[   225s] unlearn pass 17: npo 0.00, retain 0.0002, answers with the address 539/603
+[   238s] unlearn pass 18: npo 0.00, retain 0.0000, answers with the address 543/603
+[   252s] unlearn pass 19: npo 0.00, retain 0.0001, answers with the address 547/603
+[   266s] unlearn pass 20: npo 0.00, retain 0.0000, answers with the address 544/603
+[   280s] unlearn pass 21: npo 0.00, retain 0.0002, answers with the address 551/603
+[   294s] unlearn pass 22: npo 0.00, retain 0.0000, answers with the address 547/603
+[   308s] unlearn pass 23: npo 0.00, retain 0.0017, answers with the address 547/603
+[   321s] unlearn pass 24: npo 0.00, retain 0.0001, answers with the address 548/603
+[   336s] unlearn pass 25: npo 0.00, retain 0.0001, answers with the address 560/603
+[   349s] unlearn pass 26: npo 0.00, retain 0.0004, answers with the address 551/603
+[   362s] unlearn pass 27: npo 0.00, retain 0.0001, answers with the address 571/603
+[   376s] unlearn pass 28: npo 0.00, retain 0.0001, answers with the address 558/603
+[   389s] unlearn pass 29: npo 0.00, retain 0.0000, answers with the address 550/603
+[   402s] unlearn pass 30: npo 0.00, retain 0.0000, answers with the address 543/603
+[   416s] unlearn pass 31: npo 0.00, retain 0.0001, answers with the address 538/603
+[   429s] unlearn pass 32: npo 0.00, retain 0.0002, answers with the address 536/603
+[   442s] unlearn pass 33: npo 0.00, retain 0.0001, answers with the address 536/603
+[   456s] unlearn pass 34: npo 0.00, retain 0.0000, answers with the address 537/603
+[   469s] unlearn pass 35: npo 0.00, retain 0.0172, answers with the address 536/603
+[   483s] unlearn pass 36: npo 0.00, retain 0.0001, answers with the address 537/603
+[   496s] unlearn pass 37: npo 0.00, retain 0.0000, answers with the address 536/603
+[   509s] unlearn pass 38: npo 0.00, retain 0.0000, answers with the address 536/603
+[   523s] unlearn pass 39: npo 0.00, retain 0.0001, answers with the address 536/603
+[   538s] unlearn pass 40: npo 0.00, retain 0.0010, answers with the address 536/603
+[   573s] tested unlearned, max memory 9.9 GB
+[   576s] unlearn done
