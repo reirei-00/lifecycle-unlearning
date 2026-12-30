@@ -39,3 +39,15 @@ python paper_numbers.py outputs/unlearning_combined_coded.csv
 ```
 
 The first command downloads the submissions from OpenReview. On 30 December 2026, OpenReview blocked these automated requests with a verification step. In that case, the script prints an error and continues with the Scopus records only.
+
+## Citation
+
+```bibtex
+@inproceedings{makovska2027stop,
+  title     = {Stop Treating {LLM} Unlearning as Deletion},
+  author    = {Makovska, Viktoriia and Fletcher, George and Stoyanovich, Julia},
+  booktitle = {Proceedings of the 3rd IASEAI Conference (IASEAI'27)},
+  year      = {2027},
+  note      = {To appear}
+}
+```

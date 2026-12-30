@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Code for the paper: Stop Treating LLM Unlearning as Deletion"
+authors:
+  - family-names: Makovska
+    given-names: Viktoriia
+  - family-names: Fletcher
+    given-names: George
+  - family-names: Stoyanovich
+    given-names: Julia
+repository-code: "https://github.com/reirei-00/lifecycle-unlearning"
+preferred-citation:
+  type: conference-paper
+  title: "Stop Treating LLM Unlearning as Deletion"
+  authors:
+    - family-names: Makovska
+      given-names: Viktoriia
+    - family-names: Fletcher
+      given-names: George
+    - family-names: Stoyanovich
+      given-names: Julia
+  collection-title: "Proceedings of the 3rd IASEAI Conference (IASEAI'27)"
+  conference:
+    name: "IASEAI'27"
+  year: 2027
