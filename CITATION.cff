@@ -8,7 +8,7 @@ authors:
     given-names: George
   - family-names: Stoyanovich
     given-names: Julia
-repository-code: "https://github.com/reirei-00/lifecycle-unlearning"
+repository-code: "https://github.com/responsible-unlearning/lifecycle-unlearning"
 preferred-citation:
   type: conference-paper
   title: "Stop Treating LLM Unlearning as Deletion"
